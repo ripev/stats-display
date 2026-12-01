@@ -1,12 +1,16 @@
 {
-  "version": "0.1.116",
-  "url": "0.1.116/stats-display-0.1.116.zip",
-  "sha256": "3e9414e71ca0aae2af9193efb635418e3e9a22f0a27638d1cec4ced9a3ed8cba",
-  "size": 4576501,
-  "exe_sha256": "333d3f54205a7804097f6901b8a194cae7a0c30243ab24a39e54c27717f87092",
-  "published": "2026-11-26T10:28:30Z",
-  "commit": "19830458b4b05d2544448030fb1781b8258c5036",
+  "version": "0.1.118",
+  "url": "0.1.118/stats-display-0.1.118.zip",
+  "sha256": "44bf32d69ac92f3b331c87e63bb461b5a086a358f502fd6050eac3ee5ca38c1f",
+  "size": 4577928,
+  "exe_sha256": "8013e09d82f9ca0d4f6771040e993f364221606497df73c4c8c6f2192a50cfab",
+  "published": "2026-12-01T19:15:05Z",
+  "commit": "a44000b2a24d5534cf44deebb18678edb9d377ac",
   "changes": [
+    {
+      "version": "0.1.117",
+      "text": "Calendar: the day scale can show tomorrow to plan own events and tasks on it"
+    },
     {
       "version": "0.1.116",
       "text": "Tempo: the worklog form fills in the issue a meeting's or own event's time usually goes to"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.108",
       "text": "My events: a \"Сверка\" button checks own events against the scheduled Jira issues"
-    },
-    {
-      "version": "0.1.107",
-      "text": "Day scale: dragging an own event's edge inwards shortens it instead of moving the block"
     }
   ],
   "changes_url": "changes.json"
