@@ -1,12 +1,16 @@
 {
-  "version": "0.1.118",
-  "url": "0.1.118/stats-display-0.1.118.zip",
-  "sha256": "44bf32d69ac92f3b331c87e63bb461b5a086a358f502fd6050eac3ee5ca38c1f",
-  "size": 4577928,
-  "exe_sha256": "8013e09d82f9ca0d4f6771040e993f364221606497df73c4c8c6f2192a50cfab",
-  "published": "2026-12-01T19:15:05Z",
-  "commit": "a44000b2a24d5534cf44deebb18678edb9d377ac",
+  "version": "0.1.119",
+  "url": "0.1.119/stats-display-0.1.119.zip",
+  "sha256": "99e6d0688f2e4898cb72f1ad3953d4de8feea5437b1676d7865aef06a53712de",
+  "size": 4579194,
+  "exe_sha256": "819163d6ee20e6a569234765f7082b842abd32c74ca3f854975bfb9b547286a3",
+  "published": "2026-12-01T19:22:37Z",
+  "commit": "e9ff82ad88f97446e580fa200329a47c109ea93b",
   "changes": [
+    {
+      "version": "0.1.119",
+      "text": "Main window: module buttons move to the tab row, the header keeps settings and an optional \"hide\""
+    },
     {
       "version": "0.1.117",
       "text": "Calendar: the day scale can show tomorrow to plan own events and tasks on it"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.109",
       "text": "Сверка: an event is tied to an issue by its title too, and the report shows every pair with a verdict"
-    },
-    {
-      "version": "0.1.108",
-      "text": "My events: a \"Сверка\" button checks own events against the scheduled Jira issues"
     }
   ],
   "changes_url": "changes.json"
