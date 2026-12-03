@@ -1,12 +1,16 @@
 {
-  "version": "0.1.107",
-  "url": "0.1.107/workpad-0.1.107.zip",
-  "sha256": "dd4920dbf6093d74cd34ac938744588d4e1e26012622a970b7660289c48ad33c",
-  "size": 6676006,
-  "exe_sha256": "f070f499a3589a65726351c315a091cb92c4144406ee8aa5aaa57b305466af32",
-  "published": "2026-12-03T10:36:04Z",
-  "commit": "b9a71344e814cc564357caced29880a80ca79b02",
+  "version": "0.1.108",
+  "url": "0.1.108/workpad-0.1.108.zip",
+  "sha256": "e15919039da9e373ff13321ba4ba8a9984a53eede58072afb2ebf422d186ae22",
+  "size": 6678461,
+  "exe_sha256": "77ab7cec76ae431b9278d2a94cadff20caebbe55b4092eabe9b1e85888041f06",
+  "published": "2026-12-03T10:47:45Z",
+  "commit": "c718d62fa616356981da8975c9382786ecfb0c97",
   "changes": [
+    {
+      "version": "0.1.108",
+      "text": "Terminal: idle terminals start again in the folder opened (Windows, WSL or SSH)"
+    },
     {
       "version": "0.1.107",
       "text": "Run: F5 starts launch.json / tasks.json configurations in a \"Debug\" terminal"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.99",
       "text": "Editor: an opened file takes the indentation its text uses"
-    },
-    {
-      "version": "0.1.98",
-      "text": "Build: the CI image is pulled, not rebuilt; its base pinned by digest"
     }
   ],
   "changes_url": "changes.json"
