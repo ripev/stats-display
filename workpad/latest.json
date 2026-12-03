@@ -1,12 +1,16 @@
 {
-  "version": "0.1.108",
-  "url": "0.1.108/workpad-0.1.108.zip",
-  "sha256": "e15919039da9e373ff13321ba4ba8a9984a53eede58072afb2ebf422d186ae22",
-  "size": 6678461,
-  "exe_sha256": "77ab7cec76ae431b9278d2a94cadff20caebbe55b4092eabe9b1e85888041f06",
-  "published": "2026-12-03T10:47:45Z",
-  "commit": "c718d62fa616356981da8975c9382786ecfb0c97",
+  "version": "0.1.109",
+  "url": "0.1.109/workpad-0.1.109.zip",
+  "sha256": "b3a8c2f272707df44577ccf18b506d965dd6b5b8dd9d79c2afd5d0874b0cda84",
+  "size": 6680151,
+  "exe_sha256": "b99dab6fea9229aac1ebbd73eef47d931c43dcfe003a022c2ff92937cc186639",
+  "published": "2026-12-03T10:59:10Z",
+  "commit": "c288347fbcf52aee2980b6bc5803cb608d371daf",
   "changes": [
+    {
+      "version": "0.1.109",
+      "text": "Editor: word wrap on by default, a switch for it beside Split Editor Right"
+    },
     {
       "version": "0.1.108",
       "text": "Terminal: idle terminals start again in the folder opened (Windows, WSL or SSH)"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.100",
       "text": "Terminal: files dragged from the explorer type their relative paths"
-    },
-    {
-      "version": "0.1.99",
-      "text": "Editor: an opened file takes the indentation its text uses"
     }
   ],
   "changes_url": "changes.json"
