@@ -1,12 +1,20 @@
 {
-  "version": "0.1.109",
-  "url": "0.1.109/workpad-0.1.109.zip",
-  "sha256": "b3a8c2f272707df44577ccf18b506d965dd6b5b8dd9d79c2afd5d0874b0cda84",
-  "size": 6680151,
-  "exe_sha256": "b99dab6fea9229aac1ebbd73eef47d931c43dcfe003a022c2ff92937cc186639",
-  "published": "2026-12-03T10:59:10Z",
-  "commit": "c288347fbcf52aee2980b6bc5803cb608d371daf",
+  "version": "0.1.111",
+  "url": "0.1.111/workpad-0.1.111.zip",
+  "sha256": "3fd299acef95c1a1eca3f2d3a962dcc56c67aaf26f35f330217c711920949fa5",
+  "size": 6679503,
+  "exe_sha256": "24510e9ae900b89621481309012a876052bf9ed397378a55fa0ec894be34dd5f",
+  "published": "2026-12-03T11:07:40Z",
+  "commit": "0f279083213471014f5923115b8541e5c08a2e38",
   "changes": [
+    {
+      "version": "0.1.111",
+      "text": "Editor: a new file emptied again asks nothing on close"
+    },
+    {
+      "version": "0.1.110",
+      "text": "Editor: a double click after the tabs makes a new file in that group"
+    },
     {
       "version": "0.1.109",
       "text": "Editor: word wrap on by default, a switch for it beside Split Editor Right"
@@ -38,14 +46,6 @@
     {
       "version": "0.1.102",
       "text": "Tests: the explorer watcher test survives a slow inotify under wine"
-    },
-    {
-      "version": "0.1.101",
-      "text": "Markdown preview: own rendering in theme colors, synced scrolling"
-    },
-    {
-      "version": "0.1.100",
-      "text": "Terminal: files dragged from the explorer type their relative paths"
     }
   ],
   "changes_url": "changes.json"
