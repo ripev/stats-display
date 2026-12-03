@@ -1,12 +1,16 @@
 {
-  "version": "0.1.106",
-  "url": "0.1.106/workpad-0.1.106.zip",
-  "sha256": "a8b249b35ca5262c46dfbb8cbc9eac1c6dc2484b30b73d34dbdd5a77ce44dc02",
-  "size": 6632738,
-  "exe_sha256": "23eaa690db7b0d2f38fe3801982437dfcfb77e83ee48221efcd3a45c6962b618",
-  "published": "2026-12-03T06:47:48Z",
-  "commit": "b7fc79c4e1988f6a0a073566191bdeef881129b2",
+  "version": "0.1.107",
+  "url": "0.1.107/workpad-0.1.107.zip",
+  "sha256": "dd4920dbf6093d74cd34ac938744588d4e1e26012622a970b7660289c48ad33c",
+  "size": 6676006,
+  "exe_sha256": "f070f499a3589a65726351c315a091cb92c4144406ee8aa5aaa57b305466af32",
+  "published": "2026-12-03T10:36:04Z",
+  "commit": "b9a71344e814cc564357caced29880a80ca79b02",
   "changes": [
+    {
+      "version": "0.1.107",
+      "text": "Run: F5 starts launch.json / tasks.json configurations in a \"Debug\" terminal"
+    },
     {
       "version": "0.1.106",
       "text": "Explorer: no more hangs from a context lock taken twice in row_width"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.98",
       "text": "Build: the CI image is pulled, not rebuilt; its base pinned by digest"
-    },
-    {
-      "version": "0.1.97",
-      "text": "Git Graph tab: the history of all branches, filters, search, stashes"
     }
   ],
   "changes_url": "changes.json"
