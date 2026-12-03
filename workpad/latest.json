@@ -1,12 +1,20 @@
 {
-  "version": "0.1.104",
-  "url": "0.1.104/workpad-0.1.104.zip",
-  "sha256": "14ca8655cc6bfc3b06839206569dc12326f5752020c061e057266a29d064d34b",
-  "size": 6631808,
-  "exe_sha256": "f72b9fbf7538fb51b4ae986b6f43dfa95e1e9eb7fd9896e698f46f0577245ea0",
-  "published": "2026-11-25T20:59:45Z",
-  "commit": "0620d226ac5b1abc0c4ca255c46145c635457476",
+  "version": "0.1.106",
+  "url": "0.1.106/workpad-0.1.106.zip",
+  "sha256": "a8b249b35ca5262c46dfbb8cbc9eac1c6dc2484b30b73d34dbdd5a77ce44dc02",
+  "size": 6632738,
+  "exe_sha256": "23eaa690db7b0d2f38fe3801982437dfcfb77e83ee48221efcd3a45c6962b618",
+  "published": "2026-12-03T06:47:48Z",
+  "commit": "b7fc79c4e1988f6a0a073566191bdeef881129b2",
   "changes": [
+    {
+      "version": "0.1.106",
+      "text": "Explorer: no more hangs from a context lock taken twice in row_width"
+    },
+    {
+      "version": "0.1.105",
+      "text": "Hang diagnostics: a kept log and the UI thread's stack when the window stops responding"
+    },
     {
       "version": "0.1.104",
       "text": "GitLab: job logs follow their end in every group, with a switch"
@@ -38,14 +46,6 @@
     {
       "version": "0.1.97",
       "text": "Git Graph tab: the history of all branches, filters, search, stashes"
-    },
-    {
-      "version": "0.1.96",
-      "text": "Status bar: the indentation is chosen with a click, as in VS Code"
-    },
-    {
-      "version": "0.1.95",
-      "text": "Explorer: an icon for Nginx configs (nginx.conf, *.nginx, sites-available/...)"
     }
   ],
   "changes_url": "changes.json"
