@@ -1,12 +1,16 @@
 {
-  "version": "0.1.119",
-  "url": "0.1.119/stats-display-0.1.119.zip",
-  "sha256": "99e6d0688f2e4898cb72f1ad3953d4de8feea5437b1676d7865aef06a53712de",
-  "size": 4579194,
-  "exe_sha256": "819163d6ee20e6a569234765f7082b842abd32c74ca3f854975bfb9b547286a3",
-  "published": "2026-12-01T19:22:37Z",
-  "commit": "e9ff82ad88f97446e580fa200329a47c109ea93b",
+  "version": "0.1.120",
+  "url": "0.1.120/stats-display-0.1.120.zip",
+  "sha256": "2bb1d9aad15220b8b303eb3b5d5d3bd89a11b2b156cc672ee0b5c7ca0739a805",
+  "size": 4580188,
+  "exe_sha256": "f64ed0440d5c0e8829c1ecc2c52fa2289c6470a74818c4ea6e22e3934b9999d9",
+  "published": "2026-12-04T07:10:52Z",
+  "commit": "3b9be3f6179a11cd3be27eff496b200187a0134e",
   "changes": [
+    {
+      "version": "0.1.120",
+      "text": "Window edges: resize zones follow the window, not the root Ui"
+    },
     {
       "version": "0.1.119",
       "text": "Main window: module buttons move to the tab row, the header keeps settings and an optional \"hide\""
@@ -42,10 +46,6 @@
     {
       "version": "0.1.110",
       "text": "Claude: a fifth module shows the subscription limits of /usage, with notices, a tray line and its own proxy"
-    },
-    {
-      "version": "0.1.109",
-      "text": "Сверка: an event is tied to an issue by its title too, and the report shows every pair with a verdict"
     }
   ],
   "changes_url": "changes.json"
