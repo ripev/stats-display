@@ -1,12 +1,16 @@
 {
-  "version": "0.1.111",
-  "url": "0.1.111/workpad-0.1.111.zip",
-  "sha256": "3fd299acef95c1a1eca3f2d3a962dcc56c67aaf26f35f330217c711920949fa5",
-  "size": 6679503,
-  "exe_sha256": "24510e9ae900b89621481309012a876052bf9ed397378a55fa0ec894be34dd5f",
-  "published": "2026-12-03T11:07:40Z",
-  "commit": "0f279083213471014f5923115b8541e5c08a2e38",
+  "version": "0.1.112",
+  "url": "0.1.112/workpad-0.1.112.zip",
+  "sha256": "b9d560c069dd701c7e04f8be4a7c58179d9b5fd0f8c4d9d6891791d00a2bb0ee",
+  "size": 6680546,
+  "exe_sha256": "9188fa8bf96be163787fde633b49885e2e634b5a1fcb5aea2a56580a3cc32081",
+  "published": "2026-12-04T07:15:22Z",
+  "commit": "98f8f5c8703b5eed7b79b2eebf0a32ae9caa8435",
   "changes": [
+    {
+      "version": "0.1.112",
+      "text": "Editor: Shift+Alt+click selects a column, Alt+click on a cursor removes it"
+    },
     {
       "version": "0.1.111",
       "text": "Editor: a new file emptied again asks nothing on close"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.103",
       "text": "Lists: row text fades under what sits on the right, as in the headers"
-    },
-    {
-      "version": "0.1.102",
-      "text": "Tests: the explorer watcher test survives a slow inotify under wine"
     }
   ],
   "changes_url": "changes.json"
