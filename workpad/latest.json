@@ -1,12 +1,20 @@
 {
-  "version": "0.1.112",
-  "url": "0.1.112/workpad-0.1.112.zip",
-  "sha256": "b9d560c069dd701c7e04f8be4a7c58179d9b5fd0f8c4d9d6891791d00a2bb0ee",
-  "size": 6680546,
-  "exe_sha256": "9188fa8bf96be163787fde633b49885e2e634b5a1fcb5aea2a56580a3cc32081",
-  "published": "2026-12-04T07:15:22Z",
-  "commit": "98f8f5c8703b5eed7b79b2eebf0a32ae9caa8435",
+  "version": "0.1.114",
+  "url": "0.1.114/workpad-0.1.114.zip",
+  "sha256": "87acbae25360d23b33f308ef350446eeb3f2a8cf3ef7e0cb689d3105eab98c3f",
+  "size": 6700905,
+  "exe_sha256": "a53f04ccead595ce6a3d4573ff13e15e9162f02e123265d31c8c4918781d4dbb",
+  "published": "2026-12-06T13:37:34Z",
+  "commit": "ee2b34fe97580b668a813f050a4f47c80b5c67dd",
   "changes": [
+    {
+      "version": "0.1.114",
+      "text": "Tests: the explorer watcher test is skipped under wine"
+    },
+    {
+      "version": "0.1.113",
+      "text": "GitLab/Forgejo: merge a merge request from the view or its tab"
+    },
     {
       "version": "0.1.112",
       "text": "Editor: Shift+Alt+click selects a column, Alt+click on a cursor removes it"
@@ -38,14 +46,6 @@
     {
       "version": "0.1.105",
       "text": "Hang diagnostics: a kept log and the UI thread's stack when the window stops responding"
-    },
-    {
-      "version": "0.1.104",
-      "text": "GitLab: job logs follow their end in every group, with a switch"
-    },
-    {
-      "version": "0.1.103",
-      "text": "Lists: row text fades under what sits on the right, as in the headers"
     }
   ],
   "changes_url": "changes.json"
