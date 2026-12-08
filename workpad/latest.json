@@ -1,12 +1,24 @@
 {
-  "version": "0.1.114",
-  "url": "0.1.114/workpad-0.1.114.zip",
-  "sha256": "87acbae25360d23b33f308ef350446eeb3f2a8cf3ef7e0cb689d3105eab98c3f",
-  "size": 6700905,
-  "exe_sha256": "a53f04ccead595ce6a3d4573ff13e15e9162f02e123265d31c8c4918781d4dbb",
-  "published": "2026-12-06T13:37:34Z",
-  "commit": "ee2b34fe97580b668a813f050a4f47c80b5c67dd",
+  "version": "0.1.117",
+  "url": "0.1.117/workpad-0.1.117.zip",
+  "sha256": "6eed119d1acac5f5e44b2701c14665f3e03f03310cfda1b3f518ae79cb71c04d",
+  "size": 6694268,
+  "exe_sha256": "cec981fbb98c2a84744f37f55a0a5c89e1d1b3330a9f2c332bdad607d04d1384",
+  "published": "2026-12-08T15:00:05Z",
+  "commit": "6cbfa37a6e32ed378f366a0a6a1f67e81523e91f",
   "changes": [
+    {
+      "version": "0.1.117",
+      "text": "Palette: pick the color theme (Ctrl+K Ctrl+T)"
+    },
+    {
+      "version": "0.1.116",
+      "text": "UI: the selected row and the active tab stand out"
+    },
+    {
+      "version": "0.1.115",
+      "text": "Menu: submenus line up with the items"
+    },
     {
       "version": "0.1.114",
       "text": "Tests: the explorer watcher test is skipped under wine"
@@ -34,18 +46,6 @@
     {
       "version": "0.1.108",
       "text": "Terminal: idle terminals start again in the folder opened (Windows, WSL or SSH)"
-    },
-    {
-      "version": "0.1.107",
-      "text": "Run: F5 starts launch.json / tasks.json configurations in a \"Debug\" terminal"
-    },
-    {
-      "version": "0.1.106",
-      "text": "Explorer: no more hangs from a context lock taken twice in row_width"
-    },
-    {
-      "version": "0.1.105",
-      "text": "Hang diagnostics: a kept log and the UI thread's stack when the window stops responding"
     }
   ],
   "changes_url": "changes.json"
