@@ -1,12 +1,20 @@
 {
-  "version": "0.1.120",
-  "url": "0.1.120/stats-display-0.1.120.zip",
-  "sha256": "2bb1d9aad15220b8b303eb3b5d5d3bd89a11b2b156cc672ee0b5c7ca0739a805",
-  "size": 4580188,
-  "exe_sha256": "f64ed0440d5c0e8829c1ecc2c52fa2289c6470a74818c4ea6e22e3934b9999d9",
-  "published": "2026-12-04T07:10:52Z",
-  "commit": "3b9be3f6179a11cd3be27eff496b200187a0134e",
+  "version": "0.1.122",
+  "url": "0.1.122/stats-display-0.1.122.zip",
+  "sha256": "456998a1e701ce7b8395c0913f566dacbe4e817f0c93c808a6f9265696efc447",
+  "size": 4614779,
+  "exe_sha256": "3a57df947255c0beda22248208ce167fb7905a1bb361c4efdee547819aeb8168",
+  "published": "2026-12-09T19:35:09Z",
+  "commit": "170a6137ad7ddef0d862d96581f4ebdd75b29381",
   "changes": [
+    {
+      "version": "0.1.122",
+      "text": "Exchange: unread Inbox mail behind an envelope in the header, a notice for new letters"
+    },
+    {
+      "version": "0.1.121",
+      "text": "Day scale: dragging an own event or a worklog with Ctrl drops a copy"
+    },
     {
       "version": "0.1.120",
       "text": "Window edges: resize zones follow the window, not the root Ui"
@@ -38,14 +46,6 @@
     {
       "version": "0.1.112",
       "text": "Tempo: Ctrl+T shows today's worklogs and the timer as the day scale; a selected interval opens the worklog form"
-    },
-    {
-      "version": "0.1.111",
-      "text": "Settings: the list of sections scrolls, so Save and Close are not cut off at the bottom"
-    },
-    {
-      "version": "0.1.110",
-      "text": "Claude: a fifth module shows the subscription limits of /usage, with notices, a tray line and its own proxy"
     }
   ],
   "changes_url": "changes.json"
