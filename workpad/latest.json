@@ -1,12 +1,40 @@
 {
-  "version": "0.1.117",
-  "url": "0.1.117/workpad-0.1.117.zip",
-  "sha256": "6eed119d1acac5f5e44b2701c14665f3e03f03310cfda1b3f518ae79cb71c04d",
-  "size": 6694268,
-  "exe_sha256": "cec981fbb98c2a84744f37f55a0a5c89e1d1b3330a9f2c332bdad607d04d1384",
-  "published": "2026-12-08T15:00:05Z",
-  "commit": "6cbfa37a6e32ed378f366a0a6a1f67e81523e91f",
+  "version": "0.1.124",
+  "url": "0.1.124/workpad-0.1.124.zip",
+  "sha256": "ef6e713af24c3b26afafa7d614f4055ac163e48bfa09f66c8a0d4cc176a4f5a7",
+  "size": 6755515,
+  "exe_sha256": "45d2672788c06040159af99921d387fd2f1266992216b509637bf965f07f6ffd",
+  "published": "2026-12-09T19:59:35Z",
+  "commit": "d6154f9b3dfb9a4ea0d26c3dc550d27b9ac2a2f1",
   "changes": [
+    {
+      "version": "0.1.124",
+      "text": "GitLab/Forgejo: a merge request expands to its files and their diffs"
+    },
+    {
+      "version": "0.1.123",
+      "text": "Source Control: commit card on hover, a commit's changes in one tab"
+    },
+    {
+      "version": "0.1.122",
+      "text": "Source Control: one Commit / Commit & Sync button"
+    },
+    {
+      "version": "0.1.121",
+      "text": "Terminal: Ctrl+Shift+W opens a WSL terminal"
+    },
+    {
+      "version": "0.1.120",
+      "text": "Command line: --diff <file1> <file2> compares two files, -h/--help"
+    },
+    {
+      "version": "0.1.119",
+      "text": "Explorer: compare two files (Select for Compare, Compare with Selected)"
+    },
+    {
+      "version": "0.1.118",
+      "text": "Diff: open at the first change (switch over the tab, diff_first_change)"
+    },
     {
       "version": "0.1.117",
       "text": "Palette: pick the color theme (Ctrl+K Ctrl+T)"
@@ -18,34 +46,6 @@
     {
       "version": "0.1.115",
       "text": "Menu: submenus line up with the items"
-    },
-    {
-      "version": "0.1.114",
-      "text": "Tests: the explorer watcher test is skipped under wine"
-    },
-    {
-      "version": "0.1.113",
-      "text": "GitLab/Forgejo: merge a merge request from the view or its tab"
-    },
-    {
-      "version": "0.1.112",
-      "text": "Editor: Shift+Alt+click selects a column, Alt+click on a cursor removes it"
-    },
-    {
-      "version": "0.1.111",
-      "text": "Editor: a new file emptied again asks nothing on close"
-    },
-    {
-      "version": "0.1.110",
-      "text": "Editor: a double click after the tabs makes a new file in that group"
-    },
-    {
-      "version": "0.1.109",
-      "text": "Editor: word wrap on by default, a switch for it beside Split Editor Right"
-    },
-    {
-      "version": "0.1.108",
-      "text": "Terminal: idle terminals start again in the folder opened (Windows, WSL or SSH)"
     }
   ],
   "changes_url": "changes.json"
