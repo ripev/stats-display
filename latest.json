@@ -1,12 +1,16 @@
 {
-  "version": "0.1.122",
-  "url": "0.1.122/stats-display-0.1.122.zip",
-  "sha256": "456998a1e701ce7b8395c0913f566dacbe4e817f0c93c808a6f9265696efc447",
-  "size": 4614779,
-  "exe_sha256": "3a57df947255c0beda22248208ce167fb7905a1bb361c4efdee547819aeb8168",
-  "published": "2026-12-09T19:35:09Z",
-  "commit": "170a6137ad7ddef0d862d96581f4ebdd75b29381",
+  "version": "0.1.123",
+  "url": "0.1.123/stats-display-0.1.123.zip",
+  "sha256": "e9fea2d357a2658db0498023021521715f9f0eb65239f6da759c993a3c964da4",
+  "size": 4625527,
+  "exe_sha256": "149bc01cb780263b157d43f0b3b920a8932e8aae335edd7ca20489d13a984075",
+  "published": "2026-12-10T07:32:18Z",
+  "commit": "99e340df035ef1fd371ce692ace8139656bfd821",
   "changes": [
+    {
+      "version": "0.1.123",
+      "text": "Mail notice: \"delete\", the start of the letter's text, none while Outlook runs"
+    },
     {
       "version": "0.1.122",
       "text": "Exchange: unread Inbox mail behind an envelope in the header, a notice for new letters"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.113",
       "text": "Vacations: a sixth module shows colleagues' vacations as a week Gantt chart, with reminders and a tray line"
-    },
-    {
-      "version": "0.1.112",
-      "text": "Tempo: Ctrl+T shows today's worklogs and the timer as the day scale; a selected interval opens the worklog form"
     }
   ],
   "changes_url": "changes.json"
