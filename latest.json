@@ -1,12 +1,16 @@
 {
-  "version": "0.1.123",
-  "url": "0.1.123/stats-display-0.1.123.zip",
-  "sha256": "e9fea2d357a2658db0498023021521715f9f0eb65239f6da759c993a3c964da4",
-  "size": 4625527,
-  "exe_sha256": "149bc01cb780263b157d43f0b3b920a8932e8aae335edd7ca20489d13a984075",
-  "published": "2026-12-10T07:32:18Z",
-  "commit": "99e340df035ef1fd371ce692ace8139656bfd821",
+  "version": "0.1.124",
+  "url": "0.1.124/stats-display-0.1.124.zip",
+  "sha256": "43f278cf5b0cdee0de0917a9fb42fa9e1edd22539564cc0b7fdd7f96ef9f660d",
+  "size": 4628412,
+  "exe_sha256": "02dfe1ef61e8223d4458cd9e3781ad45ee3d54d024c35f6b07326bcf32af2aab",
+  "published": "2026-12-10T15:14:40Z",
+  "commit": "c2c41ea660311c949edffe3dc787ea751d591576",
   "changes": [
+    {
+      "version": "0.1.124",
+      "text": "Tempo timer: starts without an issue, tray item and hotkey, play badge"
+    },
     {
       "version": "0.1.123",
       "text": "Mail notice: \"delete\", the start of the letter's text, none while Outlook runs"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.114",
       "text": "Vacations: names are suggested from everyone ever entered, even with no vacations left"
-    },
-    {
-      "version": "0.1.113",
-      "text": "Vacations: a sixth module shows colleagues' vacations as a week Gantt chart, with reminders and a tray line"
     }
   ],
   "changes_url": "changes.json"
