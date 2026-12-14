@@ -1,12 +1,16 @@
 {
-  "version": "0.1.124",
-  "url": "0.1.124/stats-display-0.1.124.zip",
-  "sha256": "43f278cf5b0cdee0de0917a9fb42fa9e1edd22539564cc0b7fdd7f96ef9f660d",
-  "size": 4628412,
-  "exe_sha256": "02dfe1ef61e8223d4458cd9e3781ad45ee3d54d024c35f6b07326bcf32af2aab",
-  "published": "2026-12-10T15:14:40Z",
-  "commit": "c2c41ea660311c949edffe3dc787ea751d591576",
+  "version": "0.1.125",
+  "url": "0.1.125/stats-display-0.1.125.zip",
+  "sha256": "fa35218e77d4cd983086168c61b3625fcc6b4a4bc4e0241828d55bad2051af46",
+  "size": 4628046,
+  "exe_sha256": "feb5f162c45c766800577e06936fea8d999c2b271cc6e8f77b6ada1f1ea3dab5",
+  "published": "2026-12-14T08:17:35Z",
+  "commit": "e4f5ef3307c8255e0babb79c07ee7611d674126b",
   "changes": [
+    {
+      "version": "0.1.125",
+      "text": "Exchange: a meeting's link is awaited in mail up to 30 min after its start"
+    },
     {
       "version": "0.1.124",
       "text": "Tempo timer: starts without an issue, tray item and hotkey, play badge"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.115",
       "text": "Appearance: choose the tray icon (colored or flat light) and the accent color"
-    },
-    {
-      "version": "0.1.114",
-      "text": "Vacations: names are suggested from everyone ever entered, even with no vacations left"
     }
   ],
   "changes_url": "changes.json"
