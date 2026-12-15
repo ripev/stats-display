@@ -1,12 +1,16 @@
 {
-  "version": "0.1.124",
-  "url": "0.1.124/workpad-0.1.124.zip",
-  "sha256": "ef6e713af24c3b26afafa7d614f4055ac163e48bfa09f66c8a0d4cc176a4f5a7",
-  "size": 6755515,
-  "exe_sha256": "45d2672788c06040159af99921d387fd2f1266992216b509637bf965f07f6ffd",
-  "published": "2026-12-09T19:59:35Z",
-  "commit": "d6154f9b3dfb9a4ea0d26c3dc550d27b9ac2a2f1",
+  "version": "0.1.125",
+  "url": "0.1.125/workpad-0.1.125.zip",
+  "sha256": "5432ea7868af77105757a62d695c32554cf5153d91d8a9525fa278120a6f5d70",
+  "size": 6756270,
+  "exe_sha256": "8bd413ab26dbbd5d4ca9f60d993569123ef5aef41c82c236ac53133052874662",
+  "published": "2026-12-15T17:49:07Z",
+  "commit": "366913f83396e8c6baedc984a606ebfa7aeee824",
   "changes": [
+    {
+      "version": "0.1.125",
+      "text": "Terminal: a double click after the tabs opens a new terminal"
+    },
     {
       "version": "0.1.124",
       "text": "GitLab/Forgejo: a merge request expands to its files and their diffs"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.116",
       "text": "UI: the selected row and the active tab stand out"
-    },
-    {
-      "version": "0.1.115",
-      "text": "Menu: submenus line up with the items"
     }
   ],
   "changes_url": "changes.json"
