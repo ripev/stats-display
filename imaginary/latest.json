@@ -1,12 +1,44 @@
 {
-  "version": "0.1.21",
-  "url": "0.1.21/imaginary-0.1.21.zip",
-  "sha256": "be1bcf53fd98042e3a898e7c78cf7384791182bda829994e6504f0676541c6af",
-  "size": 3063720,
-  "exe_sha256": "42d9899d72cccae0a00ccb443c8537ff46c99a027afb32144e18a79719125b48",
-  "published": "2026-12-21T12:59:26Z",
-  "commit": "735cc6e686c351cc54df3a6e4017ccdf9ebdbc0a",
+  "version": "0.1.29",
+  "url": "0.1.29/imaginary-0.1.29.zip",
+  "sha256": "026c5ea985f4eed2b568c4d235676893f6978e38faa2de70ccecdbf573a1c4c5",
+  "size": 3212045,
+  "exe_sha256": "20b9678a7f5f6c3d0c8d551e1c91d04b5abb7aee87e94864ac748440fc25f6e6",
+  "published": "2026-12-21T16:35:04Z",
+  "commit": "da24314389ba41fff32d7c0410963e8d4dda3d95",
   "changes": [
+    {
+      "version": "0.1.29",
+      "text": "Text tool: Windows fonts, size, bold, italic; typed on the picture, then floats"
+    },
+    {
+      "version": "0.1.28",
+      "text": "Line tool: arrows, width, smooth edges, Shift for 45° steps"
+    },
+    {
+      "version": "0.1.27",
+      "text": "Transparency: new transparent documents, JPEG and BMP saved over white"
+    },
+    {
+      "version": "0.1.26",
+      "text": "Close the document with Ctrl+W, asking first about unsaved changes"
+    },
+    {
+      "version": "0.1.25",
+      "text": "Move tool: drag the selection or the layer, Alt for a copy; S switches selection and move"
+    },
+    {
+      "version": "0.1.24",
+      "text": "Paste from the clipboard: Ctrl+V into the active layer, the picture stays selected"
+    },
+    {
+      "version": "0.1.23",
+      "text": "New document: Ctrl+N, width and height, the clipboard picture's size"
+    },
+    {
+      "version": "0.1.22",
+      "text": "Pictures with layers: own .imgy file, asks before flattening on save"
+    },
     {
       "version": "0.1.21",
       "text": "Layers panel instead of the preview: add, delete, order, show or hide"
@@ -14,38 +46,6 @@
     {
       "version": "0.1.20",
       "text": "Panels: Alt+1/2/3 to show or hide, drag to move"
-    },
-    {
-      "version": "0.1.19",
-      "text": "Tool settings with icons: the tool at start, then each tool's defaults"
-    },
-    {
-      "version": "0.1.18",
-      "text": "Number fields: type digits right away, arrows and wheel step the value"
-    },
-    {
-      "version": "0.1.17",
-      "text": "Tool keys: S - selection, R - rectangle"
-    },
-    {
-      "version": "0.1.16",
-      "text": "Tools on a floating panel, color wheel in the palette, tool settings"
-    },
-    {
-      "version": "0.1.15",
-      "text": "Rectangle tool: outline and fill, Shift for a square"
-    },
-    {
-      "version": "0.1.14",
-      "text": "Preview panel with the visible part of the picture"
-    },
-    {
-      "version": "0.1.13",
-      "text": "Palette: foreground and background colors"
-    },
-    {
-      "version": "0.1.12",
-      "text": "Tool bar under the title bar with the Selection tool"
     }
   ],
   "changes_url": "changes.json"
