@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "url": "0.1.0/imaginary-0.1.0.zip",
+  "sha256": "d178803c64db97e92ee8e3bd3850e0b4d48d7357e5da4c4834d69fdaaff565dd",
+  "size": 2948089,
+  "exe_sha256": "a01f27e7be665fb859c53bb37aefc3259eb945f0d3a505965329fab779868ce6",
+  "published": "2026-12-21T08:14:07Z",
+  "commit": "414f6c5e6de4a975a91adaf2df7d24da56109901",
+  "changes": [
+    {
+      "version": "0.1.0",
+      "text": "Initial scaffold: picture window, open/save, self-update"
+    }
+  ],
+  "changes_url": "changes.json"
+}
