@@ -1,12 +1,16 @@
 {
-  "version": "0.1.38",
-  "url": "0.1.38/imaginary-0.1.38.zip",
-  "sha256": "d674903916f9a8ffa8118787579d0ebee77fa0d1b7eb796bb1f39a0bbf7f6b98",
-  "size": 3228092,
-  "exe_sha256": "e507a9d8c5880466bc94098ff1e8f120b630217604c41a13f683f3c2413b0c6d",
-  "published": "2026-12-21T18:04:42Z",
-  "commit": "be184e810503fe26f842bc2f1db9d23bf72a1e03",
+  "version": "0.1.39",
+  "url": "0.1.39/imaginary-0.1.39.zip",
+  "sha256": "c49e3416360333fd0482103174477dcef84d249aab8d6c398b7f81c8bd100bef",
+  "size": 3234491,
+  "exe_sha256": "1f3adf153d90e3dbc6a2bac55e02f03c7c7745f5b38823b911d0db3df8732a5a",
+  "published": "2026-12-21T18:38:03Z",
+  "commit": "178d9d357437b504f024918b741b5ea3aa17d675",
   "changes": [
+    {
+      "version": "0.1.39",
+      "text": "Icons in one style: drawn lines with theme-accent details; rectangle modes no longer take the palette colors"
+    },
     {
       "version": "0.1.38",
       "text": "Faster editing of pictures larger than a texture: only the changed tiles are updated"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.30",
       "text": "Rectangle: highlighter and invert fill modes; the fill takes the main color, the outline around it the background one"
-    },
-    {
-      "version": "0.1.29",
-      "text": "Text tool: Windows fonts, size, bold, italic; typed on the picture, then floats"
     }
   ],
   "changes_url": "changes.json"
