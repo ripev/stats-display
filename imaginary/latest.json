@@ -1,39 +1,51 @@
 {
-  "version": "0.1.10",
-  "url": "0.1.10/imaginary-0.1.10.zip",
-  "sha256": "e5293e6b9a4e32b8bf4d62994e9ec0568022bab87ee40aac7b7d62254cd59d2e",
-  "size": 2996917,
-  "exe_sha256": "bdf66afc8e6c3acc1ebc096cb1b6e88abd7d458997c721dc6c1f91887567f52f",
-  "published": "2026-12-21T09:47:44Z",
-  "commit": "bdf5ce3f638d5163f04fb8c566f9955e7c6e6f03",
+  "version": "0.1.21",
+  "url": "0.1.21/imaginary-0.1.21.zip",
+  "sha256": "be1bcf53fd98042e3a898e7c78cf7384791182bda829994e6504f0676541c6af",
+  "size": 3063720,
+  "exe_sha256": "42d9899d72cccae0a00ccb443c8537ff46c99a027afb32144e18a79719125b48",
+  "published": "2026-12-21T12:59:26Z",
+  "commit": "735cc6e686c351cc54df3a6e4017ccdf9ebdbc0a",
   "changes": [
     {
-      "version": "0.1.7",
-      "text": "Fast selection on large pictures"
+      "version": "0.1.21",
+      "text": "Layers panel instead of the preview: add, delete, order, show or hide"
     },
     {
-      "version": "0.1.6",
-      "text": "Open pictures larger than a GPU texture, shown in tiles"
+      "version": "0.1.20",
+      "text": "Panels: Alt+1/2/3 to show or hide, drag to move"
     },
     {
-      "version": "0.1.5",
-      "text": "Scroll the picture while selecting at the window edge"
+      "version": "0.1.19",
+      "text": "Tool settings with icons: the tool at start, then each tool's defaults"
     },
     {
-      "version": "0.1.4",
-      "text": "Undo and redo, ask about unsaved changes"
+      "version": "0.1.18",
+      "text": "Number fields: type digits right away, arrows and wheel step the value"
     },
     {
-      "version": "0.1.3",
-      "text": "Menu in the title bar, window without the system frame"
+      "version": "0.1.17",
+      "text": "Tool keys: S - selection, R - rectangle"
     },
     {
-      "version": "0.1.2",
-      "text": "Zoom, scroll, rectangle selection and crop to selection"
+      "version": "0.1.16",
+      "text": "Tools on a floating panel, color wheel in the palette, tool settings"
     },
     {
-      "version": "0.1.0",
-      "text": "Initial scaffold: picture window, open/save, self-update"
+      "version": "0.1.15",
+      "text": "Rectangle tool: outline and fill, Shift for a square"
+    },
+    {
+      "version": "0.1.14",
+      "text": "Preview panel with the visible part of the picture"
+    },
+    {
+      "version": "0.1.13",
+      "text": "Palette: foreground and background colors"
+    },
+    {
+      "version": "0.1.12",
+      "text": "Tool bar under the title bar with the Selection tool"
     }
   ],
   "changes_url": "changes.json"
