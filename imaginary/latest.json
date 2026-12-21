@@ -1,12 +1,36 @@
 {
-  "version": "0.1.0",
-  "url": "0.1.0/imaginary-0.1.0.zip",
-  "sha256": "d178803c64db97e92ee8e3bd3850e0b4d48d7357e5da4c4834d69fdaaff565dd",
-  "size": 2948089,
-  "exe_sha256": "a01f27e7be665fb859c53bb37aefc3259eb945f0d3a505965329fab779868ce6",
-  "published": "2026-12-21T08:14:07Z",
-  "commit": "414f6c5e6de4a975a91adaf2df7d24da56109901",
+  "version": "0.1.10",
+  "url": "0.1.10/imaginary-0.1.10.zip",
+  "sha256": "e5293e6b9a4e32b8bf4d62994e9ec0568022bab87ee40aac7b7d62254cd59d2e",
+  "size": 2996917,
+  "exe_sha256": "bdf66afc8e6c3acc1ebc096cb1b6e88abd7d458997c721dc6c1f91887567f52f",
+  "published": "2026-12-21T09:47:44Z",
+  "commit": "bdf5ce3f638d5163f04fb8c566f9955e7c6e6f03",
   "changes": [
+    {
+      "version": "0.1.7",
+      "text": "Fast selection on large pictures"
+    },
+    {
+      "version": "0.1.6",
+      "text": "Open pictures larger than a GPU texture, shown in tiles"
+    },
+    {
+      "version": "0.1.5",
+      "text": "Scroll the picture while selecting at the window edge"
+    },
+    {
+      "version": "0.1.4",
+      "text": "Undo and redo, ask about unsaved changes"
+    },
+    {
+      "version": "0.1.3",
+      "text": "Menu in the title bar, window without the system frame"
+    },
+    {
+      "version": "0.1.2",
+      "text": "Zoom, scroll, rectangle selection and crop to selection"
+    },
     {
       "version": "0.1.0",
       "text": "Initial scaffold: picture window, open/save, self-update"
