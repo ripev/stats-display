@@ -1,12 +1,28 @@
 {
-  "version": "0.1.34",
-  "url": "0.1.34/imaginary-0.1.34.zip",
-  "sha256": "d57889b7b900dbc146f9d70b47f0a8fb9d57987afc7981cc77e03af95f7ba5c0",
-  "size": 3221988,
-  "exe_sha256": "d67f4ea0157d7c3473c76854274223bbab1045f3758e3d868f587545435c34a1",
-  "published": "2026-12-21T17:19:18Z",
-  "commit": "a7764e742d108a1ed3e8d76db63f0629268a5ac6",
+  "version": "0.1.38",
+  "url": "0.1.38/imaginary-0.1.38.zip",
+  "sha256": "d674903916f9a8ffa8118787579d0ebee77fa0d1b7eb796bb1f39a0bbf7f6b98",
+  "size": 3228092,
+  "exe_sha256": "e507a9d8c5880466bc94098ff1e8f120b630217604c41a13f683f3c2413b0c6d",
+  "published": "2026-12-21T18:04:42Z",
+  "commit": "be184e810503fe26f842bc2f1db9d23bf72a1e03",
   "changes": [
+    {
+      "version": "0.1.38",
+      "text": "Faster editing of pictures larger than a texture: only the changed tiles are updated"
+    },
+    {
+      "version": "0.1.37",
+      "text": "Adding, deleting and moving layers, cropping and growing the canvas are instant on large pictures"
+    },
+    {
+      "version": "0.1.36",
+      "text": "Faster editing of large pictures with layers: only the changed part is laid over again and sent to the screen"
+    },
+    {
+      "version": "0.1.35",
+      "text": "Undo keeps only the changed part of the picture: a much longer history on large pictures"
+    },
     {
       "version": "0.1.34",
       "text": "The shape and line being dragged show only inside the selection, where they will be drawn"
@@ -30,22 +46,6 @@
     {
       "version": "0.1.29",
       "text": "Text tool: Windows fonts, size, bold, italic; typed on the picture, then floats"
-    },
-    {
-      "version": "0.1.28",
-      "text": "Line tool: arrows, width, smooth edges, Shift for 45° steps"
-    },
-    {
-      "version": "0.1.27",
-      "text": "Transparency: new transparent documents, JPEG and BMP saved over white"
-    },
-    {
-      "version": "0.1.26",
-      "text": "Close the document with Ctrl+W, asking first about unsaved changes"
-    },
-    {
-      "version": "0.1.25",
-      "text": "Move tool: drag the selection or the layer, Alt for a copy; S switches selection and move"
     }
   ],
   "changes_url": "changes.json"
