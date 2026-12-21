@@ -1,12 +1,16 @@
 {
-  "version": "0.1.125",
-  "url": "0.1.125/workpad-0.1.125.zip",
-  "sha256": "5432ea7868af77105757a62d695c32554cf5153d91d8a9525fa278120a6f5d70",
-  "size": 6756270,
-  "exe_sha256": "8bd413ab26dbbd5d4ca9f60d993569123ef5aef41c82c236ac53133052874662",
-  "published": "2026-12-15T17:49:07Z",
-  "commit": "366913f83396e8c6baedc984a606ebfa7aeee824",
+  "version": "0.1.128",
+  "url": "0.1.128/workpad-0.1.128.zip",
+  "sha256": "166e2c9c0b4f28b21fcfacd221aae4d1d1cdea7eb75d511cadcbb361063abcce",
+  "size": 6757151,
+  "exe_sha256": "6e00f29bd9fd73746c705d982aa4d988778a19486e56957df3b3fbfebacd340c",
+  "published": "2026-12-21T10:12:35Z",
+  "commit": "f9a4def74a8d2dc40129bd871677cbed9a6c7b1f",
   "changes": [
+    {
+      "version": "0.1.128",
+      "text": "GitLab/Forgejo: an action's failure closes, and goes away by itself"
+    },
     {
       "version": "0.1.125",
       "text": "Terminal: a double click after the tabs opens a new terminal"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.117",
       "text": "Palette: pick the color theme (Ctrl+K Ctrl+T)"
-    },
-    {
-      "version": "0.1.116",
-      "text": "UI: the selected row and the active tab stand out"
     }
   ],
   "changes_url": "changes.json"
