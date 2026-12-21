@@ -1,12 +1,32 @@
 {
-  "version": "0.1.29",
-  "url": "0.1.29/imaginary-0.1.29.zip",
-  "sha256": "026c5ea985f4eed2b568c4d235676893f6978e38faa2de70ccecdbf573a1c4c5",
-  "size": 3212045,
-  "exe_sha256": "20b9678a7f5f6c3d0c8d551e1c91d04b5abb7aee87e94864ac748440fc25f6e6",
-  "published": "2026-12-21T16:35:04Z",
-  "commit": "da24314389ba41fff32d7c0410963e8d4dda3d95",
+  "version": "0.1.34",
+  "url": "0.1.34/imaginary-0.1.34.zip",
+  "sha256": "d57889b7b900dbc146f9d70b47f0a8fb9d57987afc7981cc77e03af95f7ba5c0",
+  "size": 3221988,
+  "exe_sha256": "d67f4ea0157d7c3473c76854274223bbab1045f3758e3d868f587545435c34a1",
+  "published": "2026-12-21T17:19:18Z",
+  "commit": "a7764e742d108a1ed3e8d76db63f0629268a5ac6",
   "changes": [
+    {
+      "version": "0.1.34",
+      "text": "The shape and line being dragged show only inside the selection, where they will be drawn"
+    },
+    {
+      "version": "0.1.33",
+      "text": "Arrow keys move floating pixels (Shift: by 10), Enter lays them down, Esc puts them back"
+    },
+    {
+      "version": "0.1.32",
+      "text": "Pasting a picture bigger than the canvas asks: paste without resizing, or grow the picture"
+    },
+    {
+      "version": "0.1.31",
+      "text": "Copy and cut: Ctrl+C and Ctrl+X put the selected pixels of the layer into the clipboard"
+    },
+    {
+      "version": "0.1.30",
+      "text": "Rectangle: highlighter and invert fill modes; the fill takes the main color, the outline around it the background one"
+    },
     {
       "version": "0.1.29",
       "text": "Text tool: Windows fonts, size, bold, italic; typed on the picture, then floats"
@@ -26,26 +46,6 @@
     {
       "version": "0.1.25",
       "text": "Move tool: drag the selection or the layer, Alt for a copy; S switches selection and move"
-    },
-    {
-      "version": "0.1.24",
-      "text": "Paste from the clipboard: Ctrl+V into the active layer, the picture stays selected"
-    },
-    {
-      "version": "0.1.23",
-      "text": "New document: Ctrl+N, width and height, the clipboard picture's size"
-    },
-    {
-      "version": "0.1.22",
-      "text": "Pictures with layers: own .imgy file, asks before flattening on save"
-    },
-    {
-      "version": "0.1.21",
-      "text": "Layers panel instead of the preview: add, delete, order, show or hide"
-    },
-    {
-      "version": "0.1.20",
-      "text": "Panels: Alt+1/2/3 to show or hide, drag to move"
     }
   ],
   "changes_url": "changes.json"
