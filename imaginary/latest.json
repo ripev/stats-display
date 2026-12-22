@@ -1,12 +1,16 @@
 {
-  "version": "0.1.43",
-  "url": "0.1.43/imaginary-0.1.43.zip",
-  "sha256": "ee8b2c88f735032bd1de924ca4f4ca587fa2499dc1bc7bf63e6db6294110c0a6",
-  "size": 3298520,
-  "exe_sha256": "e2d96d3539c77b0d48e8a729ad97cfe938a9f8bca4f62fb05d13fd26f6e7d83b",
-  "published": "2026-12-22T08:08:36Z",
-  "commit": "2ba6ce3deee83fc265689c1892598822683741b3",
+  "version": "0.1.44",
+  "url": "0.1.44/imaginary-0.1.44.zip",
+  "sha256": "756e14090cf64f6233552322e7faa8a5e59692d7b84f007c9924bf187e4540d7",
+  "size": 3306679,
+  "exe_sha256": "785f1c7903fcb9ac796489f118103419ff3e394faf683b725b6c8908ef8d186d",
+  "published": "2026-12-22T09:00:57Z",
+  "commit": "5480278e5b81da262cebc0ee6b043c422b9a35ba",
   "changes": [
+    {
+      "version": "0.1.44",
+      "text": "Canvas size (Ctrl+Shift+R): larger or smaller, the picture kept at a chosen side, proportions kept if wanted"
+    },
     {
       "version": "0.1.43",
       "text": "Resize the picture (Ctrl+R): pixels or percent, proportions, smooth or nearest resampling"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.34",
       "text": "The shape and line being dragged show only inside the selection, where they will be drawn"
-    },
-    {
-      "version": "0.1.33",
-      "text": "Arrow keys move floating pixels (Shift: by 10), Enter lays them down, Esc puts them back"
     }
   ],
   "changes_url": "changes.json"
