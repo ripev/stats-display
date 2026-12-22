@@ -1,12 +1,16 @@
 {
-  "version": "0.1.39",
-  "url": "0.1.39/imaginary-0.1.39.zip",
-  "sha256": "c49e3416360333fd0482103174477dcef84d249aab8d6c398b7f81c8bd100bef",
-  "size": 3234491,
-  "exe_sha256": "1f3adf153d90e3dbc6a2bac55e02f03c7c7745f5b38823b911d0db3df8732a5a",
-  "published": "2026-12-21T18:38:03Z",
-  "commit": "178d9d357437b504f024918b741b5ea3aa17d675",
+  "version": "0.1.40",
+  "url": "0.1.40/imaginary-0.1.40.zip",
+  "sha256": "1d500958b1f8e556ec1123f7c494f5ff7d2c54951af4ea9921fd466310bd2dac",
+  "size": 3242483,
+  "exe_sha256": "c297891b1a06674edb0951b91ec9131fc652e464341afb7b881f33f776060a9c",
+  "published": "2026-12-22T06:30:18Z",
+  "commit": "03fa2d3aaeaee70a7aeff7a9f08e08a2a81acfef",
   "changes": [
+    {
+      "version": "0.1.40",
+      "text": "Photos from a phone open the right way up (EXIF orientation)"
+    },
     {
       "version": "0.1.39",
       "text": "Icons in one style: drawn lines with theme-accent details; rectangle modes no longer take the palette colors"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.31",
       "text": "Copy and cut: Ctrl+C and Ctrl+X put the selected pixels of the layer into the clipboard"
-    },
-    {
-      "version": "0.1.30",
-      "text": "Rectangle: highlighter and invert fill modes; the fill takes the main color, the outline around it the background one"
     }
   ],
   "changes_url": "changes.json"
