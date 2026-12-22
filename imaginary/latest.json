@@ -1,51 +1,51 @@
 {
-  "version": "0.1.46",
-  "url": "0.1.46/imaginary-0.1.46.zip",
-  "sha256": "970b28193d713f0a4fc06a127888d152554692d9149f521bd5bc06f86e384e81",
-  "size": 3319891,
-  "exe_sha256": "ef7b86f364a4e88d4772098426cd41913de7708ce61ebbafbab7d578cd402505",
-  "published": "2026-12-22T09:34:23Z",
-  "commit": "f7652ea693895548cd0fe1a07cf3b5675b18e190",
+  "version": "0.2.0",
+  "url": "0.2.0/imaginary-0.2.0.zip",
+  "sha256": "1b361afc78facc2c4e2e8d9e824fdf8a9d46f33b86d46369f952f7b063fa6528",
+  "size": 3454287,
+  "exe_sha256": "267fa440584b2d64779da3ae595626b6c9e8dba9ce33bd06edeca1a7a6e7ab25",
+  "published": "2026-12-22T14:17:25Z",
+  "commit": "0dc07003bdd532b7eb7ba6c9197a00f0b721fafa",
   "changes": [
     {
-      "version": "0.1.46",
-      "text": "Brush and pencil (B): freehand, left button - foreground, right - background, Shift+click - a straight line"
+      "version": "0.2.0",
+      "text": "Version 0.2.0: layers, text layers, selection shapes and the magic wand, adjustments and effects"
     },
     {
-      "version": "0.1.45",
-      "text": "Color picker (I): left button - foreground, right - background; Alt+click in the rectangle and line tools"
+      "version": "0.1.64",
+      "text": "Magic wand on noisy photos: the selection outline drawn coarser from afar, moving the selection much faster"
     },
     {
-      "version": "0.1.44",
-      "text": "Canvas size (Ctrl+Shift+R): larger or smaller, the picture kept at a chosen side, proportions kept if wanted"
+      "version": "0.1.63",
+      "text": "Adjustments and effects: much faster on large pictures (all cores), the preview of a large area worked out in the background"
     },
     {
-      "version": "0.1.43",
-      "text": "Resize the picture (Ctrl+R): pixels or percent, proportions, smooth or nearest resampling"
+      "version": "0.1.62",
+      "text": "Text layers: each text is its own layer, click it with the Text tool to edit the text, font and color; kept editable in .imgy"
     },
     {
-      "version": "0.1.41",
-      "text": "Rotate and flip the whole picture (Image menu, Ctrl+H / Ctrl+G / Ctrl+J, Ctrl+Shift+H / Ctrl+Shift+V)"
+      "version": "0.1.61",
+      "text": "Text: kerning and ligatures (shaped by harfrust)"
     },
     {
-      "version": "0.1.40",
-      "text": "Photos from a phone open the right way up (EXIF orientation)"
+      "version": "0.1.60",
+      "text": "Effects menu: pixelate and blur the selection (to hide data on screenshots), the last size kept"
     },
     {
-      "version": "0.1.39",
-      "text": "Icons in one style: drawn lines with theme-accent details; rectangle modes no longer take the palette colors"
+      "version": "0.1.59",
+      "text": "Layers: drag a layer up or down in the Layers panel to reorder it"
     },
     {
-      "version": "0.1.38",
-      "text": "Faster editing of pictures larger than a texture: only the changed tiles are updated"
+      "version": "0.1.58",
+      "text": "Adjustments menu: invert, black and white, auto-level, brightness / contrast, hue / saturation with a live preview"
     },
     {
-      "version": "0.1.37",
-      "text": "Adding, deleting and moving layers, cropping and growing the canvas are instant on large pictures"
+      "version": "0.1.57",
+      "text": "Moving and cutting leave transparency on any layer (no longer the background color)"
     },
     {
-      "version": "0.1.36",
-      "text": "Faster editing of large pictures with layers: only the changed part is laid over again and sent to the screen"
+      "version": "0.1.56",
+      "text": "Delete erases the selected pixels to transparency on any layer (no longer the background color)"
     }
   ],
   "changes_url": "changes.json"
