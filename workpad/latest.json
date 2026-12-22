@@ -1,11 +1,11 @@
 {
-  "version": "0.1.128",
-  "url": "0.1.128/workpad-0.1.128.zip",
-  "sha256": "166e2c9c0b4f28b21fcfacd221aae4d1d1cdea7eb75d511cadcbb361063abcce",
-  "size": 6757151,
-  "exe_sha256": "6e00f29bd9fd73746c705d982aa4d988778a19486e56957df3b3fbfebacd340c",
-  "published": "2026-12-21T10:12:35Z",
-  "commit": "f9a4def74a8d2dc40129bd871677cbed9a6c7b1f",
+  "version": "0.1.129",
+  "url": "0.1.129/workpad-0.1.129.zip",
+  "sha256": "d1c27c70c4d7832222dba3e3f75a24f27f2f9d8bf7092691a9a4caf2ea53c95c",
+  "size": 6757531,
+  "exe_sha256": "272998963360bde84c0b20ee6b97c8ca74a2a3733e4347b1ca59c942f37b4232",
+  "published": "2026-12-22T07:19:42Z",
+  "commit": "7a179e4ae76c711870e42cd3f95297f2490a0896",
   "changes": [
     {
       "version": "0.1.128",
