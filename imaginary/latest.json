@@ -1,12 +1,16 @@
 {
-  "version": "0.1.40",
-  "url": "0.1.40/imaginary-0.1.40.zip",
-  "sha256": "1d500958b1f8e556ec1123f7c494f5ff7d2c54951af4ea9921fd466310bd2dac",
-  "size": 3242483,
-  "exe_sha256": "c297891b1a06674edb0951b91ec9131fc652e464341afb7b881f33f776060a9c",
-  "published": "2026-12-22T06:30:18Z",
-  "commit": "03fa2d3aaeaee70a7aeff7a9f08e08a2a81acfef",
+  "version": "0.1.41",
+  "url": "0.1.41/imaginary-0.1.41.zip",
+  "sha256": "b3b079ce2c5adf41447ee31d3cc8ddc6ba6fe2bf65da9a92a07c10ee4f9f50d9",
+  "size": 3243983,
+  "exe_sha256": "758d0dbbfb5edc2a98ae51aa0780bcd94e6e4f5a0493cbbceeda143127047cd6",
+  "published": "2026-12-22T07:09:07Z",
+  "commit": "7ba3ffac1268406557d156185f01f3a8f7598458",
   "changes": [
+    {
+      "version": "0.1.41",
+      "text": "Rotate and flip the whole picture (Image menu, Ctrl+H / Ctrl+G / Ctrl+J, Ctrl+Shift+H / Ctrl+Shift+V)"
+    },
     {
       "version": "0.1.40",
       "text": "Photos from a phone open the right way up (EXIF orientation)"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.32",
       "text": "Pasting a picture bigger than the canvas asks: paste without resizing, or grow the picture"
-    },
-    {
-      "version": "0.1.31",
-      "text": "Copy and cut: Ctrl+C and Ctrl+X put the selected pixels of the layer into the clipboard"
     }
   ],
   "changes_url": "changes.json"
