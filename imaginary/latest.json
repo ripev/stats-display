@@ -1,12 +1,44 @@
 {
-  "version": "0.2.0",
-  "url": "0.2.0/imaginary-0.2.0.zip",
-  "sha256": "1b361afc78facc2c4e2e8d9e824fdf8a9d46f33b86d46369f952f7b063fa6528",
-  "size": 3454287,
-  "exe_sha256": "267fa440584b2d64779da3ae595626b6c9e8dba9ce33bd06edeca1a7a6e7ab25",
-  "published": "2026-12-22T14:17:25Z",
-  "commit": "0dc07003bdd532b7eb7ba6c9197a00f0b721fafa",
+  "version": "0.2.8",
+  "url": "0.2.8/imaginary-0.2.8.zip",
+  "sha256": "01fdf9f5cd38f6f7d9f597b4ac5560c29185bc3027cc1decb383ad7f999ed708",
+  "size": 3675664,
+  "exe_sha256": "30e7c4632375947298299e86fce703ff84974e5d1a8c958cc7b29bc30e214bbc",
+  "published": "2026-12-22T21:26:58Z",
+  "commit": "2f343b39379c46fc582d728ddc2e2464af89ce7e",
   "changes": [
+    {
+      "version": "0.2.8",
+      "text": "Smoother brush: history memory counted once a stroke, only the changed layer's thumbnail redrawn"
+    },
+    {
+      "version": "0.2.7",
+      "text": "Less work when idle: the selection outline animated only when seen, the checkerboard one texture"
+    },
+    {
+      "version": "0.2.6",
+      "text": "Gradient tool: linear or radial, to the background color or to transparency"
+    },
+    {
+      "version": "0.2.5",
+      "text": "Highlight Selection (the rest darkened on a layer of its own) and Outline Selection"
+    },
+    {
+      "version": "0.2.4",
+      "text": "Copy Merged (Ctrl+Shift+C): what is seen, all the visible layers, into the clipboard"
+    },
+    {
+      "version": "0.2.3",
+      "text": "HEIC photos (iPhone and others) opened by the Windows codec"
+    },
+    {
+      "version": "0.2.2",
+      "text": "WebP: saved with a chosen quality (the file size shown) or lossless"
+    },
+    {
+      "version": "0.2.1",
+      "text": "ICO: open icons and save them as a set of sizes"
+    },
     {
       "version": "0.2.0",
       "text": "Version 0.2.0: layers, text layers, selection shapes and the magic wand, adjustments and effects"
@@ -14,38 +46,6 @@
     {
       "version": "0.1.64",
       "text": "Magic wand on noisy photos: the selection outline drawn coarser from afar, moving the selection much faster"
-    },
-    {
-      "version": "0.1.63",
-      "text": "Adjustments and effects: much faster on large pictures (all cores), the preview of a large area worked out in the background"
-    },
-    {
-      "version": "0.1.62",
-      "text": "Text layers: each text is its own layer, click it with the Text tool to edit the text, font and color; kept editable in .imgy"
-    },
-    {
-      "version": "0.1.61",
-      "text": "Text: kerning and ligatures (shaped by harfrust)"
-    },
-    {
-      "version": "0.1.60",
-      "text": "Effects menu: pixelate and blur the selection (to hide data on screenshots), the last size kept"
-    },
-    {
-      "version": "0.1.59",
-      "text": "Layers: drag a layer up or down in the Layers panel to reorder it"
-    },
-    {
-      "version": "0.1.58",
-      "text": "Adjustments menu: invert, black and white, auto-level, brightness / contrast, hue / saturation with a live preview"
-    },
-    {
-      "version": "0.1.57",
-      "text": "Moving and cutting leave transparency on any layer (no longer the background color)"
-    },
-    {
-      "version": "0.1.56",
-      "text": "Delete erases the selected pixels to transparency on any layer (no longer the background color)"
     }
   ],
   "changes_url": "changes.json"
