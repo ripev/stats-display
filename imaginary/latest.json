@@ -1,12 +1,16 @@
 {
-  "version": "0.1.42",
-  "url": "0.1.42/imaginary-0.1.42.zip",
-  "sha256": "e6d2e58bd6384ced0462943fda498e71d2596b10b3a7f64187a8430ee5fc27ea",
-  "size": 3244333,
-  "exe_sha256": "dfc5a824e2966d915c13af26cc0f7022c9a93f8c6446fd1fad7915361da612cb",
-  "published": "2026-12-22T07:16:47Z",
-  "commit": "4cb1070629c0532c748e1329f8bfa21eb90c278a",
+  "version": "0.1.43",
+  "url": "0.1.43/imaginary-0.1.43.zip",
+  "sha256": "ee8b2c88f735032bd1de924ca4f4ca587fa2499dc1bc7bf63e6db6294110c0a6",
+  "size": 3298520,
+  "exe_sha256": "e2d96d3539c77b0d48e8a729ad97cfe938a9f8bca4f62fb05d13fd26f6e7d83b",
+  "published": "2026-12-22T08:08:36Z",
+  "commit": "2ba6ce3deee83fc265689c1892598822683741b3",
   "changes": [
+    {
+      "version": "0.1.43",
+      "text": "Resize the picture (Ctrl+R): pixels or percent, proportions, smooth or nearest resampling"
+    },
     {
       "version": "0.1.41",
       "text": "Rotate and flip the whole picture (Image menu, Ctrl+H / Ctrl+G / Ctrl+J, Ctrl+Shift+H / Ctrl+Shift+V)"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.33",
       "text": "Arrow keys move floating pixels (Shift: by 10), Enter lays them down, Esc puts them back"
-    },
-    {
-      "version": "0.1.32",
-      "text": "Pasting a picture bigger than the canvas asks: paste without resizing, or grow the picture"
     }
   ],
   "changes_url": "changes.json"
