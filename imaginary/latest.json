@@ -1,12 +1,16 @@
 {
-  "version": "0.1.45",
-  "url": "0.1.45/imaginary-0.1.45.zip",
-  "sha256": "0a8f572af0295330f1236959e0e86124b0fd4b3bf7c07e4b6656c9ad1c6c1214",
-  "size": 3307529,
-  "exe_sha256": "8ab9fcd32b66f596bcaee005426c66fc7024f8a326e0bd61b9bb865a3c68ca6b",
-  "published": "2026-12-22T09:11:25Z",
-  "commit": "abfbea7ee4a22a1c8ce3aad5c995dd55a68afe62",
+  "version": "0.1.46",
+  "url": "0.1.46/imaginary-0.1.46.zip",
+  "sha256": "970b28193d713f0a4fc06a127888d152554692d9149f521bd5bc06f86e384e81",
+  "size": 3319891,
+  "exe_sha256": "ef7b86f364a4e88d4772098426cd41913de7708ce61ebbafbab7d578cd402505",
+  "published": "2026-12-22T09:34:23Z",
+  "commit": "f7652ea693895548cd0fe1a07cf3b5675b18e190",
   "changes": [
+    {
+      "version": "0.1.46",
+      "text": "Brush and pencil (B): freehand, left button - foreground, right - background, Shift+click - a straight line"
+    },
     {
       "version": "0.1.45",
       "text": "Color picker (I): left button - foreground, right - background; Alt+click in the rectangle and line tools"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.36",
       "text": "Faster editing of large pictures with layers: only the changed part is laid over again and sent to the screen"
-    },
-    {
-      "version": "0.1.35",
-      "text": "Undo keeps only the changed part of the picture: a much longer history on large pictures"
     }
   ],
   "changes_url": "changes.json"
