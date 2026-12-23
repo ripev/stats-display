@@ -1,12 +1,16 @@
 {
-  "version": "0.1.125",
-  "url": "0.1.125/stats-display-0.1.125.zip",
-  "sha256": "fa35218e77d4cd983086168c61b3625fcc6b4a4bc4e0241828d55bad2051af46",
-  "size": 4628046,
-  "exe_sha256": "feb5f162c45c766800577e06936fea8d999c2b271cc6e8f77b6ada1f1ea3dab5",
-  "published": "2026-12-14T08:17:35Z",
-  "commit": "e4f5ef3307c8255e0babb79c07ee7611d674126b",
+  "version": "0.2.0",
+  "url": "0.2.0/stats-display-0.2.0.zip",
+  "sha256": "aec39af61144be46d9d22f75841ba9cce70c94c7b33cf352784cb9cd9e37dd25",
+  "size": 4629353,
+  "exe_sha256": "7cc16b5fc340c4a15e5cb34644bd102b7d76a52d377db3dad54a6707d80c2cd9",
+  "published": "2026-12-23T20:04:55Z",
+  "commit": "73c98a6cd7c28015bf131c0e8f49f7871df95f36",
   "changes": [
+    {
+      "version": "0.2.0",
+      "text": "Own events: seven more icons, picked from a week of Tempo worklogs"
+    },
     {
       "version": "0.1.125",
       "text": "Exchange: a meeting's link is awaited in mail up to 30 min after its start"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.116",
       "text": "Tempo: the worklog form fills in the issue a meeting's or own event's time usually goes to"
-    },
-    {
-      "version": "0.1.115",
-      "text": "Appearance: choose the tray icon (colored or flat light) and the accent color"
     }
   ],
   "changes_url": "changes.json"
