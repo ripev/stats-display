@@ -1,12 +1,20 @@
 {
-  "version": "0.1.129",
-  "url": "0.1.129/workpad-0.1.129.zip",
-  "sha256": "d1c27c70c4d7832222dba3e3f75a24f27f2f9d8bf7092691a9a4caf2ea53c95c",
-  "size": 6757531,
-  "exe_sha256": "272998963360bde84c0b20ee6b97c8ca74a2a3733e4347b1ca59c942f37b4232",
-  "published": "2026-12-22T07:19:42Z",
-  "commit": "7a179e4ae76c711870e42cd3f95297f2490a0896",
+  "version": "0.2.1",
+  "url": "0.2.1/workpad-0.2.1.zip",
+  "sha256": "17b85297532b7a20b494427a4a755ad146607ca4cc5167cba7dc69a2f97377cf",
+  "size": 6758573,
+  "exe_sha256": "d242aab4126afac44409c2fbdb0ad0b12b5570703e18bb056ed3441ac79aba23",
+  "published": "2026-12-23T20:12:13Z",
+  "commit": "8844abc1a1eebbfc678772d911def612f970e451",
   "changes": [
+    {
+      "version": "0.2.1",
+      "text": "Dialogs: an accent frame instead of veiling the whole window"
+    },
+    {
+      "version": "0.2.0",
+      "text": "Panel: Ctrl+J moves the keyboard to the terminal, hiding it back to the editor"
+    },
     {
       "version": "0.1.128",
       "text": "GitLab/Forgejo: an action's failure closes, and goes away by itself"
@@ -38,14 +46,6 @@
     {
       "version": "0.1.119",
       "text": "Explorer: compare two files (Select for Compare, Compare with Selected)"
-    },
-    {
-      "version": "0.1.118",
-      "text": "Diff: open at the first change (switch over the tab, diff_first_change)"
-    },
-    {
-      "version": "0.1.117",
-      "text": "Palette: pick the color theme (Ctrl+K Ctrl+T)"
     }
   ],
   "changes_url": "changes.json"
