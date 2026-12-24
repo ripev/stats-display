@@ -1,12 +1,16 @@
 {
-  "version": "0.2.2",
-  "url": "0.2.2/workpad-0.2.2.zip",
-  "sha256": "80eaa13c18a74ca7d0d34336ac799dca9bd8dc5d21cff11ac08010e6ab8e75bc",
-  "size": 6758945,
-  "exe_sha256": "d70bb94b663fefc72a9f667845a4f979b89050a15fa4bb1748847036c91346c5",
-  "published": "2026-12-24T11:56:38Z",
-  "commit": "2619f107ad6f47096a3277dd990c5fa81cfe5b67",
+  "version": "0.2.3",
+  "url": "0.2.3/workpad-0.2.3.zip",
+  "sha256": "d07173877dc76e40ca414f92363c4a96d62780d35c55aa625bf453de76b24822",
+  "size": 6766365,
+  "exe_sha256": "812d3f24b08f6ead67a74b5ee80ee3a568ac1c9ba477af0492535e3b526f3095",
+  "published": "2026-12-24T16:14:42Z",
+  "commit": "f5234ad2f418f2a013495d46ab4719e2fe35a2fb",
   "changes": [
+    {
+      "version": "0.2.3",
+      "text": "Terminal: a window in the background flashes when a terminal calls"
+    },
     {
       "version": "0.2.2",
       "text": "Side bar: a window always opens on the file explorer"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.121",
       "text": "Terminal: Ctrl+Shift+W opens a WSL terminal"
-    },
-    {
-      "version": "0.1.120",
-      "text": "Command line: --diff <file1> <file2> compares two files, -h/--help"
     }
   ],
   "changes_url": "changes.json"
