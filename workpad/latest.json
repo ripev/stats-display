@@ -1,12 +1,16 @@
 {
-  "version": "0.2.1",
-  "url": "0.2.1/workpad-0.2.1.zip",
-  "sha256": "17b85297532b7a20b494427a4a755ad146607ca4cc5167cba7dc69a2f97377cf",
-  "size": 6758573,
-  "exe_sha256": "d242aab4126afac44409c2fbdb0ad0b12b5570703e18bb056ed3441ac79aba23",
-  "published": "2026-12-23T20:12:13Z",
-  "commit": "8844abc1a1eebbfc678772d911def612f970e451",
+  "version": "0.2.2",
+  "url": "0.2.2/workpad-0.2.2.zip",
+  "sha256": "80eaa13c18a74ca7d0d34336ac799dca9bd8dc5d21cff11ac08010e6ab8e75bc",
+  "size": 6758945,
+  "exe_sha256": "d70bb94b663fefc72a9f667845a4f979b89050a15fa4bb1748847036c91346c5",
+  "published": "2026-12-24T11:56:38Z",
+  "commit": "2619f107ad6f47096a3277dd990c5fa81cfe5b67",
   "changes": [
+    {
+      "version": "0.2.2",
+      "text": "Side bar: a window always opens on the file explorer"
+    },
     {
       "version": "0.2.1",
       "text": "Dialogs: an accent frame instead of veiling the whole window"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.120",
       "text": "Command line: --diff <file1> <file2> compares two files, -h/--help"
-    },
-    {
-      "version": "0.1.119",
-      "text": "Explorer: compare two files (Select for Compare, Compare with Selected)"
     }
   ],
   "changes_url": "changes.json"
