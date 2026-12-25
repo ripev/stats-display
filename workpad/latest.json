@@ -1,12 +1,16 @@
 {
-  "version": "0.2.3",
-  "url": "0.2.3/workpad-0.2.3.zip",
-  "sha256": "d07173877dc76e40ca414f92363c4a96d62780d35c55aa625bf453de76b24822",
-  "size": 6766365,
-  "exe_sha256": "812d3f24b08f6ead67a74b5ee80ee3a568ac1c9ba477af0492535e3b526f3095",
-  "published": "2026-12-24T16:14:42Z",
-  "commit": "f5234ad2f418f2a013495d46ab4719e2fe35a2fb",
+  "version": "0.2.4",
+  "url": "0.2.4/workpad-0.2.4.zip",
+  "sha256": "7b28466bf533df1240b930fb3d2c99bb5058b1c90e18a0a193b0cb93d710731e",
+  "size": 6766174,
+  "exe_sha256": "e8292602d72bebb6b5c127af2c18b09b1c0d2be90c70b55424bb83dd695c19b6",
+  "published": "2026-12-25T06:58:38Z",
+  "commit": "965c4c5e9d92fa70a9acd7ce0a193c18a798e450",
   "changes": [
+    {
+      "version": "0.2.4",
+      "text": "Terminal: programs that follow the focus hear about it"
+    },
     {
       "version": "0.2.3",
       "text": "Terminal: a window in the background flashes when a terminal calls"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.122",
       "text": "Source Control: one Commit / Commit & Sync button"
-    },
-    {
-      "version": "0.1.121",
-      "text": "Terminal: Ctrl+Shift+W opens a WSL terminal"
     }
   ],
   "changes_url": "changes.json"
