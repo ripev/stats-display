@@ -1,12 +1,20 @@
 {
-  "version": "0.2.9",
-  "url": "0.2.9/workpad-0.2.9.zip",
-  "sha256": "89418e9c08d8c5f7a5f2182e5d0ff4920ba77795c3805b4d2088c99ccd136784",
-  "size": 6778938,
-  "exe_sha256": "a17e5b470d2b2ec7ac0f9b5ecbfac495089191f3028300eca311783025787eab",
-  "published": "2026-12-25T12:56:11Z",
-  "commit": "40b92f52fbb62e1c19a290d68ed40589e0c8ca15",
+  "version": "0.2.11",
+  "url": "0.2.11/workpad-0.2.11.zip",
+  "sha256": "f03bdde67971c9a5e268e76d86da6b1ef23daa19cddbda27f6837cfa60089140",
+  "size": 6779127,
+  "exe_sha256": "0329620c9e9c2cea824bb446827e50a2b428316e91d262f7362dfe8fd655c71b",
+  "published": "2026-12-25T13:24:45Z",
+  "commit": "588fbd85d996af5bd96ee1dae7c1219bdf5ec99d",
   "changes": [
+    {
+      "version": "0.2.11",
+      "text": "Build: rotate target, which had grown to 130 GB"
+    },
+    {
+      "version": "0.2.10",
+      "text": "Explorer: our own icon for Jenkinsfile"
+    },
     {
       "version": "0.2.9",
       "text": "Explorer: the shell icon shrunk to the size of the Seti glyphs"
@@ -42,14 +50,6 @@
     {
       "version": "0.2.1",
       "text": "Dialogs: an accent frame instead of veiling the whole window"
-    },
-    {
-      "version": "0.2.0",
-      "text": "Panel: Ctrl+J moves the keyboard to the terminal, hiding it back to the editor"
-    },
-    {
-      "version": "0.1.128",
-      "text": "GitLab/Forgejo: an action's failure closes, and goes away by itself"
     }
   ],
   "changes_url": "changes.json"
