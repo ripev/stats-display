@@ -1,12 +1,20 @@
 {
-  "version": "0.2.4",
-  "url": "0.2.4/workpad-0.2.4.zip",
-  "sha256": "7b28466bf533df1240b930fb3d2c99bb5058b1c90e18a0a193b0cb93d710731e",
-  "size": 6766174,
-  "exe_sha256": "e8292602d72bebb6b5c127af2c18b09b1c0d2be90c70b55424bb83dd695c19b6",
-  "published": "2026-12-25T06:58:38Z",
-  "commit": "965c4c5e9d92fa70a9acd7ce0a193c18a798e450",
+  "version": "0.2.6",
+  "url": "0.2.6/workpad-0.2.6.zip",
+  "sha256": "3bbcfcca735c815dacceae874bed065242ab42902ee75897e6e67a5a95599dad",
+  "size": 6765893,
+  "exe_sha256": "f9986f915d0c8269ae29f0de682eb9c765b931f88272ebc67253d677565025f3",
+  "published": "2026-12-25T08:57:53Z",
+  "commit": "3ca2d9e101fcb911bd63e041bb96bc375cbdc451",
   "changes": [
+    {
+      "version": "0.2.5",
+      "text": "Version 0.2.5, backlog and notes for the call that waits on"
+    },
+    {
+      "version": "0.2.4",
+      "text": "Terminal: a question waits on until the user answers it"
+    },
     {
       "version": "0.2.4",
       "text": "Terminal: programs that follow the focus hear about it"
@@ -42,10 +50,6 @@
     {
       "version": "0.1.123",
       "text": "Source Control: commit card on hover, a commit's changes in one tab"
-    },
-    {
-      "version": "0.1.122",
-      "text": "Source Control: one Commit / Commit & Sync button"
     }
   ],
   "changes_url": "changes.json"
