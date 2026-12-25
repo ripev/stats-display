@@ -1,12 +1,24 @@
 {
-  "version": "0.2.8",
-  "url": "0.2.8/imaginary-0.2.8.zip",
-  "sha256": "01fdf9f5cd38f6f7d9f597b4ac5560c29185bc3027cc1decb383ad7f999ed708",
-  "size": 3675664,
-  "exe_sha256": "30e7c4632375947298299e86fce703ff84974e5d1a8c958cc7b29bc30e214bbc",
-  "published": "2026-12-22T21:26:58Z",
-  "commit": "2f343b39379c46fc582d728ddc2e2464af89ce7e",
+  "version": "0.2.11",
+  "url": "0.2.11/imaginary-0.2.11.zip",
+  "sha256": "0abeba9887a3bf82f15fb3996bb89dbb4a219b76b59cd5f22e47f63130f86011",
+  "size": 3688546,
+  "exe_sha256": "386b77d2cc81d77a1010f464e78444e70132c401bc2075594ee65fdebd9059f2",
+  "published": "2026-12-25T12:21:09Z",
+  "commit": "7676392bd1dbd83a8e5e7b9916d08dd0773ef491",
   "changes": [
+    {
+      "version": "0.2.11",
+      "text": "Resize the selected pixels by the handles round them (the move tool)"
+    },
+    {
+      "version": "0.2.10",
+      "text": "Dialogs with a value take the keyboard as they open: type the number and press Enter"
+    },
+    {
+      "version": "0.2.9",
+      "text": "Several pictures open at once, each in its own tab: copy and paste between them"
+    },
     {
       "version": "0.2.8",
       "text": "Smoother brush: history memory counted once a stroke, only the changed layer's thumbnail redrawn"
@@ -34,18 +46,6 @@
     {
       "version": "0.2.2",
       "text": "WebP: saved with a chosen quality (the file size shown) or lossless"
-    },
-    {
-      "version": "0.2.1",
-      "text": "ICO: open icons and save them as a set of sizes"
-    },
-    {
-      "version": "0.2.0",
-      "text": "Version 0.2.0: layers, text layers, selection shapes and the magic wand, adjustments and effects"
-    },
-    {
-      "version": "0.1.64",
-      "text": "Magic wand on noisy photos: the selection outline drawn coarser from afar, moving the selection much faster"
     }
   ],
   "changes_url": "changes.json"
