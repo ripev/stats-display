@@ -1,12 +1,20 @@
 {
-  "version": "0.2.6",
-  "url": "0.2.6/workpad-0.2.6.zip",
-  "sha256": "3bbcfcca735c815dacceae874bed065242ab42902ee75897e6e67a5a95599dad",
-  "size": 6765893,
-  "exe_sha256": "f9986f915d0c8269ae29f0de682eb9c765b931f88272ebc67253d677565025f3",
-  "published": "2026-12-25T08:57:53Z",
-  "commit": "3ca2d9e101fcb911bd63e041bb96bc375cbdc451",
+  "version": "0.2.8",
+  "url": "0.2.8/workpad-0.2.8.zip",
+  "sha256": "c116c1aa7ca7bef37917b507f7ab50a1ca4c2f40e817ba1470482dab9c5a901e",
+  "size": 6778045,
+  "exe_sha256": "320acd121199e010c716e2130b9fd2d656b6a7dfbe7581b2051de3c11ef58a77",
+  "published": "2026-12-25T10:37:58Z",
+  "commit": "b5ec439d07bcd6b0c5c8e96ef1a0a544e50a371e",
   "changes": [
+    {
+      "version": "0.2.8",
+      "text": "Explorer: our own icons for the types Seti misses, folders, tuned colors"
+    },
+    {
+      "version": "0.2.7",
+      "text": "Markdown preview: find in the rendered text (Ctrl+F)"
+    },
     {
       "version": "0.2.5",
       "text": "Version 0.2.5, backlog and notes for the call that waits on"
@@ -42,14 +50,6 @@
     {
       "version": "0.1.125",
       "text": "Terminal: a double click after the tabs opens a new terminal"
-    },
-    {
-      "version": "0.1.124",
-      "text": "GitLab/Forgejo: a merge request expands to its files and their diffs"
-    },
-    {
-      "version": "0.1.123",
-      "text": "Source Control: commit card on hover, a commit's changes in one tab"
     }
   ],
   "changes_url": "changes.json"
