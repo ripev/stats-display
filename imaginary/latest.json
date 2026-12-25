@@ -1,11 +1,11 @@
 {
-  "version": "0.2.12",
-  "url": "0.2.12/imaginary-0.2.12.zip",
-  "sha256": "455a37cc81333f1e4b340945eadfc49e1f51b40e65eebefc2a408da16b326951",
-  "size": 3689532,
-  "exe_sha256": "e1734841cd7be5ecdcc6ad15b0c818191a907fd996a57aea73e4af27ac601e7d",
-  "published": "2026-12-25T13:58:22Z",
-  "commit": "0664cbc4ba3523efe5aa139199c526c28005dae3",
+  "version": "0.2.13",
+  "url": "0.2.13/imaginary-0.2.13.zip",
+  "sha256": "b44ac33b6280d3cad446486f7241da35bf2434a5c392e00b48653b76c83bafbb",
+  "size": 3689275,
+  "exe_sha256": "1044db909b15fe7018bffc229d16a975df86a238c12fdd4be5e1232bf18cd06f",
+  "published": "2026-12-25T14:28:10Z",
+  "commit": "179adda85bfaa337c683a7660bdf9a6d066e7359",
   "changes": [
     {
       "version": "0.2.11",
