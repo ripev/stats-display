@@ -1,12 +1,16 @@
 {
-  "version": "0.2.11",
-  "url": "0.2.11/workpad-0.2.11.zip",
-  "sha256": "f03bdde67971c9a5e268e76d86da6b1ef23daa19cddbda27f6837cfa60089140",
-  "size": 6779127,
-  "exe_sha256": "0329620c9e9c2cea824bb446827e50a2b428316e91d262f7362dfe8fd655c71b",
-  "published": "2026-12-25T13:24:45Z",
-  "commit": "588fbd85d996af5bd96ee1dae7c1219bdf5ec99d",
+  "version": "0.2.12",
+  "url": "0.2.12/workpad-0.2.12.zip",
+  "sha256": "d350132aaba033e62867ff1609524eef9ee01efce5f5d97941f6abe76c2acebb",
+  "size": 6777881,
+  "exe_sha256": "1edcb54f23699438f216c7ff5f5e7efbb0a85be37921ac29367c017a14893fe2",
+  "published": "2026-12-25T13:38:51Z",
+  "commit": "eccbcb0705594db894b16227715ffc1e581d2597",
   "changes": [
+    {
+      "version": "0.2.12",
+      "text": "Build: -Deep left the build scripts to run again"
+    },
     {
       "version": "0.2.11",
       "text": "Build: rotate target, which had grown to 130 GB"
@@ -46,10 +50,6 @@
     {
       "version": "0.2.2",
       "text": "Side bar: a window always opens on the file explorer"
-    },
-    {
-      "version": "0.2.1",
-      "text": "Dialogs: an accent frame instead of veiling the whole window"
     }
   ],
   "changes_url": "changes.json"
