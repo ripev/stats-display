@@ -1,12 +1,16 @@
 {
-  "version": "0.2.1",
-  "url": "0.2.1/stats-display-0.2.1.zip",
-  "sha256": "5a8e564916cbdb15cfd179f5156f7ff30fb0e8b5bd28da773dc47a9bb27c7a3d",
-  "size": 4628509,
-  "exe_sha256": "e2912dc72da7904814ee1d5338c55b1ae0ec56cab2181e1d4503c8d4add5412d",
-  "published": "2026-12-25T14:01:56Z",
-  "commit": "967a685ffcffa3768c8db1b506f3df34bfa3d392",
+  "version": "0.2.2",
+  "url": "0.2.2/stats-display-0.2.2.zip",
+  "sha256": "5cf5d40b50524b90e5e8e8b308d393c9995b447253b7a265f73cd8db4b6cee98",
+  "size": 4629877,
+  "exe_sha256": "08d66322bfc1ce21bd122109b62a2aeffe364efb2fc44b52d6f9f9866166c6fc",
+  "published": "2026-12-28T07:04:05Z",
+  "commit": "2947ef2262d095f51470934e77e91bd479dc9cd4",
   "changes": [
+    {
+      "version": "0.2.2",
+      "text": "Flat tray icon: the color opposes the Windows taskbar theme"
+    },
     {
       "version": "0.2.0",
       "text": "Own events: seven more icons, picked from a week of Tempo worklogs"
@@ -42,10 +46,6 @@
     {
       "version": "0.1.117",
       "text": "Calendar: the day scale can show tomorrow to plan own events and tasks on it"
-    },
-    {
-      "version": "0.1.116",
-      "text": "Tempo: the worklog form fills in the issue a meeting's or own event's time usually goes to"
     }
   ],
   "changes_url": "changes.json"
