@@ -1,11 +1,11 @@
 {
-  "version": "0.2.2",
-  "url": "0.2.2/stats-display-0.2.2.zip",
-  "sha256": "5cf5d40b50524b90e5e8e8b308d393c9995b447253b7a265f73cd8db4b6cee98",
-  "size": 4629877,
-  "exe_sha256": "08d66322bfc1ce21bd122109b62a2aeffe364efb2fc44b52d6f9f9866166c6fc",
-  "published": "2026-12-28T07:04:05Z",
-  "commit": "2947ef2262d095f51470934e77e91bd479dc9cd4",
+  "version": "0.2.3",
+  "url": "0.2.3/stats-display-0.2.3.zip",
+  "sha256": "0db96215cf19ccc7f32d5477d2c7484412aeaa5c081e17f7f8eba35f9ab1a1c5",
+  "size": 4629560,
+  "exe_sha256": "48e1bab5c6f2b41291ab7f7b2400460471ac996cb5c5f9f6e64aa7d77123f326",
+  "published": "2026-12-28T21:41:11Z",
+  "commit": "a4286b56d1e78dd0ca2b598893f3269a271509b0",
   "changes": [
     {
       "version": "0.2.2",
