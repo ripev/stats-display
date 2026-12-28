@@ -1,12 +1,16 @@
 {
-  "version": "0.2.13",
-  "url": "0.2.13/workpad-0.2.13.zip",
-  "sha256": "652e03dfb317ad42dc42c1f5b9af6776563dc4eb3ad5cc9c9d12546d201f7a2f",
-  "size": 6778048,
-  "exe_sha256": "0943fad293ee9f684d129e71bb3da401181e00b39b490c2e4446c284d775f226",
-  "published": "2026-12-25T13:56:09Z",
-  "commit": "08c44831d2e50f7ebf6bfbab0679fa2c57702836",
+  "version": "0.2.14",
+  "url": "0.2.14/workpad-0.2.14.zip",
+  "sha256": "83742df0eeb018a87de3e5ab96476476bf030b94c0af9457454eba8fd042e1b2",
+  "size": 6778650,
+  "exe_sha256": "f10735690910e8626f1ed0faa0b8429378f17f30a936b0456340a0a8a29c47c7",
+  "published": "2026-12-28T07:25:27Z",
+  "commit": "1b08a4edbc83642778a76857f4c7c28a5093d9df",
   "changes": [
+    {
+      "version": "0.2.14",
+      "text": "Terminal: a theme of its own, dark by default in the light theme"
+    },
     {
       "version": "0.2.12",
       "text": "Build: -Deep left the build scripts to run again"
@@ -46,10 +50,6 @@
     {
       "version": "0.2.3",
       "text": "Terminal: a window in the background flashes when a terminal calls"
-    },
-    {
-      "version": "0.2.2",
-      "text": "Side bar: a window always opens on the file explorer"
     }
   ],
   "changes_url": "changes.json"
