@@ -1,12 +1,20 @@
 {
-  "version": "0.2.14",
-  "url": "0.2.14/workpad-0.2.14.zip",
-  "sha256": "83742df0eeb018a87de3e5ab96476476bf030b94c0af9457454eba8fd042e1b2",
-  "size": 6778650,
-  "exe_sha256": "f10735690910e8626f1ed0faa0b8429378f17f30a936b0456340a0a8a29c47c7",
-  "published": "2026-12-28T07:25:27Z",
-  "commit": "1b08a4edbc83642778a76857f4c7c28a5093d9df",
+  "version": "0.2.16",
+  "url": "0.2.16/workpad-0.2.16.zip",
+  "sha256": "455854e5a574b64a6c435d07348320bba5fba4583fb9fc65d59c9df653ce434f",
+  "size": 6839232,
+  "exe_sha256": "fd2c8fec7a99932146c3a0264941d66c76a0f0305670364f9307479dc179ef48",
+  "published": "2026-12-28T23:39:53Z",
+  "commit": "6fa57a9d420cead92466ff6f8744292f23e6b0c1",
   "changes": [
+    {
+      "version": "0.2.16",
+      "text": "Settings and history: one safe way to the files on disk"
+    },
+    {
+      "version": "0.2.15",
+      "text": "Build: keep the last three copies of what a build writes, not a week of them"
+    },
     {
       "version": "0.2.14",
       "text": "Terminal: a theme of its own, dark by default in the light theme"
@@ -38,18 +46,6 @@
     {
       "version": "0.2.5",
       "text": "Version 0.2.5, backlog and notes for the call that waits on"
-    },
-    {
-      "version": "0.2.4",
-      "text": "Terminal: a question waits on until the user answers it"
-    },
-    {
-      "version": "0.2.4",
-      "text": "Terminal: programs that follow the focus hear about it"
-    },
-    {
-      "version": "0.2.3",
-      "text": "Terminal: a window in the background flashes when a terminal calls"
     }
   ],
   "changes_url": "changes.json"
