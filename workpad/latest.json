@@ -1,12 +1,16 @@
 {
-  "version": "0.2.17",
-  "url": "0.2.17/workpad-0.2.17.zip",
-  "sha256": "015ab405ef10309fb680b27940632f37159cfc146818f61d0fbfca0b204957e8",
-  "size": 6839579,
-  "exe_sha256": "7e9c1b5826502eaf2aa5d7e84e8535fb497f6280ce3d0656fd1a4db04a9e8801",
-  "published": "2026-12-29T07:02:32Z",
-  "commit": "c54fcd1683b25524e05f29213226c21d38e52db1",
+  "version": "0.2.18",
+  "url": "0.2.18/workpad-0.2.18.zip",
+  "sha256": "e37de2f1eb38259f4285f8f6c52c1816911487deeef4910ad0a17bb620430ac9",
+  "size": 6840002,
+  "exe_sha256": "36e3f7094d1c485db2e5aa3b12bdf4c008e0821e0a39578d6263239ad5b4a3d2",
+  "published": "2026-12-29T20:32:39Z",
+  "commit": "ab1c42f196a95602fdbbde3074ce98ead2c05cbf",
   "changes": [
+    {
+      "version": "0.2.18",
+      "text": "Markdown preview: the find row goes away when the find is closed"
+    },
     {
       "version": "0.2.17",
       "text": "Terminal attention: coming to the window ends the call"
@@ -42,10 +46,6 @@
     {
       "version": "0.2.8",
       "text": "Explorer: our own icons for the types Seti misses, folders, tuned colors"
-    },
-    {
-      "version": "0.2.7",
-      "text": "Markdown preview: find in the rendered text (Ctrl+F)"
     }
   ],
   "changes_url": "changes.json"
