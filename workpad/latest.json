@@ -1,12 +1,16 @@
 {
-  "version": "0.2.16",
-  "url": "0.2.16/workpad-0.2.16.zip",
-  "sha256": "455854e5a574b64a6c435d07348320bba5fba4583fb9fc65d59c9df653ce434f",
-  "size": 6839232,
-  "exe_sha256": "fd2c8fec7a99932146c3a0264941d66c76a0f0305670364f9307479dc179ef48",
-  "published": "2026-12-28T23:39:53Z",
-  "commit": "6fa57a9d420cead92466ff6f8744292f23e6b0c1",
+  "version": "0.2.17",
+  "url": "0.2.17/workpad-0.2.17.zip",
+  "sha256": "015ab405ef10309fb680b27940632f37159cfc146818f61d0fbfca0b204957e8",
+  "size": 6839579,
+  "exe_sha256": "7e9c1b5826502eaf2aa5d7e84e8535fb497f6280ce3d0656fd1a4db04a9e8801",
+  "published": "2026-12-29T07:02:32Z",
+  "commit": "c54fcd1683b25524e05f29213226c21d38e52db1",
   "changes": [
+    {
+      "version": "0.2.17",
+      "text": "Terminal attention: coming to the window ends the call"
+    },
     {
       "version": "0.2.16",
       "text": "Settings and history: one safe way to the files on disk"
@@ -42,10 +46,6 @@
     {
       "version": "0.2.7",
       "text": "Markdown preview: find in the rendered text (Ctrl+F)"
-    },
-    {
-      "version": "0.2.5",
-      "text": "Version 0.2.5, backlog and notes for the call that waits on"
     }
   ],
   "changes_url": "changes.json"
