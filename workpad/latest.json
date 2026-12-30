@@ -1,12 +1,24 @@
 {
-  "version": "0.2.18",
-  "url": "0.2.18/workpad-0.2.18.zip",
-  "sha256": "e37de2f1eb38259f4285f8f6c52c1816911487deeef4910ad0a17bb620430ac9",
-  "size": 6840002,
-  "exe_sha256": "36e3f7094d1c485db2e5aa3b12bdf4c008e0821e0a39578d6263239ad5b4a3d2",
-  "published": "2026-12-29T20:32:39Z",
-  "commit": "ab1c42f196a95602fdbbde3074ce98ead2c05cbf",
+  "version": "0.2.21",
+  "url": "0.2.21/workpad-0.2.21.zip",
+  "sha256": "8054278c96fc4858cb0fff88e80f25047b1409d53affc4ca47921d689bf1b300",
+  "size": 6839986,
+  "exe_sha256": "2a2612574b98dbedc8217c836e6b24d7f051281c25ebe88bd99757a57a5a3ece",
+  "published": "2026-12-30T21:34:50Z",
+  "commit": "22b9381929eb9660dd93920764fa171a51553655",
   "changes": [
+    {
+      "version": "0.2.21",
+      "text": "The empty page keeps its list, and the hints are a setting"
+    },
+    {
+      "version": "0.2.20",
+      "text": "A shell on another machine is never busy"
+    },
+    {
+      "version": "0.2.19",
+      "text": "A new folder opens on its own files"
+    },
     {
       "version": "0.2.18",
       "text": "Markdown preview: the find row goes away when the find is closed"
@@ -34,18 +46,6 @@
     {
       "version": "0.2.11",
       "text": "Build: rotate target, which had grown to 130 GB"
-    },
-    {
-      "version": "0.2.10",
-      "text": "Explorer: our own icon for Jenkinsfile"
-    },
-    {
-      "version": "0.2.9",
-      "text": "Explorer: the shell icon shrunk to the size of the Seti glyphs"
-    },
-    {
-      "version": "0.2.8",
-      "text": "Explorer: our own icons for the types Seti misses, folders, tuned colors"
     }
   ],
   "changes_url": "changes.json"
